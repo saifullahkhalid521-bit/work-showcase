@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Saved Wishlist | MyStore</title>
+  <meta name="description" content="Manage your saved favorite products, move them to your bag, or share your curation.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <main>
+    <div class="page-title-wrap">
+      <h1>Your Saved Wishlist</h1>
+      <p class="section-subtitle">Keep track of products you love, compare prices, and move them to your shopping bag anytime.</p>
+    </div>
+
+    <div class="wishlist-actions-bar" id="wishlistActionBar" style="display: none;">
+      <span id="wishlistCountText" style="font-weight: 600; color: var(--text-secondary);"></span>
+      <button id="moveAllBtn" class="btn btn-secondary btn-sm">
+        <i class="fa-solid fa-cart-arrow-down"></i> Move All to Bag
+      </button>
+    </div>
+
+    <div id="wishlist-container">
+      <p class="loading-message">Loading saved items...</p>
+    </div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/wishlistPage.js"></script>
+  <script src="js/loadNav.js"></script>
+</body>
+</html>

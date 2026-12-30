@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Details | MyStore</title>
+  <meta name="description" content="View product specifications, customer reviews, pricing, and fast delivery options.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <main>
+    <!-- Dynamic Breadcrumb Navigation -->
+    <nav class="breadcrumbs" id="breadcrumbs" aria-label="Breadcrumb">
+      <a href="index.html"><i class="fa-solid fa-house"></i> Home</a>
+      <span class="sep">/</span>
+      <a href="products.html">Products</a>
+      <span class="sep">/</span>
+      <span class="active-crumb" id="breadcrumbCurrent">Loading...</span>
+    </nav>
+
+    <!-- Main 2-Column Product Showcase -->
+    <div id="product-detail">
+      <div class="skeleton-card" style="height: 440px;">
+        <div class="skeleton-anim skeleton-img" style="height: 100%;"></div>
+      </div>
+      <div class="skeleton-card" style="height: 440px;">
+        <div class="skeleton-anim skeleton-title"></div>
+        <div class="skeleton-anim skeleton-line"></div>
+        <div class="skeleton-anim skeleton-title" style="height: 40px; margin: 20px 0;"></div>
+        <div class="skeleton-anim skeleton-btn"></div>
+      </div>
+    </div>
+
+    <!-- Customer Reviews Section -->
+    <section class="reviews-section" id="reviews-section" style="display: none;">
+      <h2>Verified Customer Reviews</h2>
+      <div class="reviews-grid" id="reviews-grid"></div>
+    </section>
+
+    <!-- Related Products Recommendations -->
+    <section class="featured" id="related-section" style="display: none; margin-top: 40px;">
+      <div class="section-header">
+        <div class="section-header-left">
+          <h2>You May Also Like</h2>
+          <p class="section-subtitle">Complementary products from the same department</p>
+        </div>
+      </div>
+      <div id="related-products-grid"></div>
+    </section>
+
+    <div id="error-box2"></div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/wishlist.js"></script>
+  <script src="js/product.js"></script>
+  <script src="js/loadNav.js"></script>
+</body>
+</html>
