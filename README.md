@@ -24,3 +24,9 @@ This project is a retail e-commerce storefront that presents products and promot
 ### 5. MyStore — Interactive E-Commerce Website
 
 MyStore is a multi-page online store demonstration with product discovery and shopping flows. Users can browse product listings and categories, open individual product details, add items to a cart, adjust quantities, manage a wishlist, and move through the checkout interface. Product and category information is retrieved from the DummyJSON API, while cart and wishlist state are managed in the browser using Local Storage so that saved items persist between visits. GSAP and ScrollTrigger are included for motion effects, and a lightweight Node.js HTTP server is provided for local serving. **Technologies:** HTML5, CSS3, Vanilla JavaScript, DummyJSON API, Fetch API, Local Storage, GSAP, ScrollTrigger, and Node.js.
+
+
+### 6. Urban Bean — Coffee Shop Website
+
+Urban Bean is a coffee shop website designed to give visitors an inviting online experience and make it easy to explore the café. Visitors can browse the coffee menu, view the gallery, find location and contact information, and access a customer login demo page. The site uses responsive navigation and JavaScript-powered interface behaviour, including gallery interactions and page enhancements. **Technologies:** HTML5, CSS3, and Vanilla JavaScript, with Font Awesome for icons.
+
