@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Send a ProGarage service appointment request with your vehicle details, preferred date and service needs. Demo form only.">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Request a Service Appointment | ProGarage">
+    <meta property="og:description" content="Send a ProGarage service appointment request with your vehicle details, preferred date and service needs. Demo form only.">
+    <title>Request a Service Appointment | ProGarage</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@700;900&family=Rajdhani:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar" aria-label="Primary navigation">
+        <div class="container nav-container">
+            <div class="logo">
+                <span class="logo-icon">⚙️</span>
+                <span class="logo-text">PRO<span>GARAGE</span></span>
+            </div>
+            <div class="nav-links" id="primary-navigation">
+                <a href="index.html">Home</a>
+                <a href="services.html">Services</a>
+                <a href="about.html">About</a>
+                <a href="pricing.html">Pricing</a>
+                <a href="contact.html">Contact</a>
+                <a href="booking.html" class="btn-primary active">Book Now</a>
+            </div>
+            <button class="mobile-menu-toggle" id="mobileMenuToggle" type="button" aria-label="Open navigation menu" aria-controls="primary-navigation" aria-expanded="false">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1 class="page-title">Schedule Your Service</h1>
+            <p class="page-subtitle">Send a service request for this frontend demonstration.</p>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking bg-animated-light">
+        <div class="container">
+            <div class="booking-content">
+                <div class="booking-info">
+                    <h2>Book Your Appointment</h2>
+                    <p>Choose your preferred date, time, and service. Our team will contact you to confirm availability and discuss any details.</p>
+                    <div class="booking-benefits">
+                        <div class="benefit">
+                            <span class="benefit-icon">⚡</span>
+                            <span>Quick confirmation</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-icon">📅</span>
+                            <span>Flexible scheduling</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-icon">💬</span>
+                            <span>Friendly support</span>
+                        </div>
+                        <div class="benefit">
+                            <span class="benefit-icon">🔧</span>
+                            <span>Expert technicians</span>
+                        </div>
+                    </div>
+                    
+                    <div class="booking-contact">
+                        <h3>Prefer to call?</h3>
+                        <a href="tel:+15551234567" class="btn btn-secondary" style="width: 100%; justify-content: center;">
+                            <span class="icon">📞</span>
+                            Call: (555) 123-4567
+                        </a>
+                        <p style="margin-top: 1rem; color: var(--text-gray);">Mon-Fri: 8AM-6PM | Sat: 9AM-4PM</p>
+                    </div>
+                </div>
+                
+                <form class="booking-form" id="bookingForm">
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name" required placeholder="John Doe">
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email" required placeholder="john@example.com">
+                    </div>
+                    <div class="form-group">
+                        <label for="carModel">Car Model</label>
+                        <input type="text" id="carModel" name="carModel" required placeholder="e.g., Toyota Camry 2020">
+                    </div>
+                    <div class="form-group">
+                        <label for="carYear">Year</label>
+                        <input type="number" id="carYear" name="carYear" min="1990" max="2026" placeholder="2020">
+                    </div>
+                    <div class="form-group">
+                        <label for="licensePlate">License Plate (Optional)</label>
+                        <input type="text" id="licensePlate" name="licensePlate" placeholder="ABC-1234" style="text-transform: uppercase;">
+                    </div>
+                    <div class="form-group">
+                        <label for="serviceType">Service Type</label>
+                        <select id="serviceType" name="serviceType" required>
+                            <option value="">Select a service</option>
+                            <optgroup label="Individual Services">
+                                <option value="engine">Engine Diagnostics - $89+</option>
+                                <option value="oil">Oil Change - $49+</option>
+                                <option value="brake">Brake Repair - $149+</option>
+                                <option value="ac">AC Service - $129+</option>
+                                <option value="alignment">Wheel Alignment - $99+</option>
+                                <option value="detailing">Car Wash & Detailing - $199+</option>
+                            </optgroup>
+                            <optgroup label="Service Packages">
+                                <option value="basic">Essential Care Package - $99+</option>
+                                <option value="complete">Complete Service Package - $249+</option>
+                                <option value="premium">Ultimate Care Package - $449+</option>
+                            </optgroup>
+                            <option value="custom">Custom / Multiple Services</option>
+                        </select>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="preferredDate">Preferred Date</label>
+                            <input type="date" id="preferredDate" name="preferredDate" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="preferredTime">Preferred Time</label>
+                            <select id="preferredTime" name="preferredTime" required>
+                                <option value="">Select time</option>
+                                <option value="8:00">8:00 AM</option>
+                                <option value="9:00">9:00 AM</option>
+                                <option value="10:00">10:00 AM</option>
+                                <option value="11:00">11:00 AM</option>
+                                <option value="12:00">12:00 PM</option>
+                                <option value="13:00">1:00 PM</option>
+                                <option value="14:00">2:00 PM</option>
+                                <option value="15:00">3:00 PM</option>
+                                <option value="16:00">4:00 PM</option>
+                                <option value="17:00">5:00 PM</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Additional Notes (Optional)</label>
+                        <textarea id="message" name="message" rows="4" placeholder="Any specific concerns, symptoms, or requests?"></textarea>
+                    </div>
+                    <div class="form-group checkbox-group">
+                        <label class="checkbox-label">
+                            <input type="checkbox" id="updates" name="updates" checked>
+                            <span class="checkbox-custom"></span>
+                            <span>Send me service reminders & promotions via email/SMS</span>
+                        </label>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-submit">
+                        <span class="btn-text">Submit Booking Request</span>
+                        <span class="btn-loader"></span>
+                    </button>
+                    <p class="form-disclaimer">Demo only: submitting this form does not book an appointment or send your information to a server.</p>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- What Happens Next -->
+    <section class="process bg-animated-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Happens Next</h2>
+                <p class="section-subtitle">Our simple 3-step process</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-step" data-animation="slide-up">
+                    <div class="step-number">1</div>
+                    <h3>Submit Request</h3>
+                    <p>Fill out the booking form with your preferred date, time, and service details.</p>
+                </div>
+                <div class="process-step" data-animation="slide-up">
+                    <div class="step-number">2</div>
+                    <h3>We Confirm</h3>
+                    <p>Our team reviews your request and contacts you within 24 hours to confirm your appointment.</p>
+                </div>
+                <div class="process-step" data-animation="slide-up">
+                    <div class="step-number">3</div>
+                    <h3>Get Serviced</h3>
+                    <p>Drop off your vehicle and our certified technicians take care of the rest.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials -->
+    <section class="testimonials bg-animated-light">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">What Our Customers Say</h2>
+                <p class="section-subtitle">Real feedback from real people</p>
+            </div>
+            <div class="testimonials-slider">
+                <button class="slider-btn prev" id="prevTestimonial" type="button" aria-label="Previous testimonial">‹</button>
+                <div class="testimonials-track" id="testimonialsTrack">
+                    <div class="testimonial-card active">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"Exceptional service! The team diagnosed and fixed my car's transmission issue in record time. They were transparent about costs and delivered exactly what they promised. Highly recommend!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Michael Rodriguez</h4>
+                                <p>Honda Accord 2019</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"I've been bringing my car here for 5 years now. The staff is knowledgeable, friendly, and always goes above and beyond. They treat every customer like family. Best garage in town!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Sarah Johnson</h4>
+                                <p>Toyota RAV4 2021</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"Professional, efficient, and honest. They found issues I didn't even know existed and fixed them at a fair price. The peace of mind knowing my family is safe on the road is priceless."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>David Chen</h4>
+                                <p>Ford Explorer 2020</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="testimonial-rating">★★★★★</div>
+                        <p class="testimonial-text">"Amazing experience from start to finish. Booking was easy, service was fast, and the quality exceeded my expectations. They even washed my car for free! Will definitely be back."</p>
+                        <div class="testimonial-author">
+                            <div class="author-info">
+                                <h4>Emily Thompson</h4>
+                                <p>Mazda CX-5 2022</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="slider-btn next" id="nextTestimonial" type="button" aria-label="Next testimonial">›</button>
+            </div>
+            <div class="testimonials-dots" id="testimonialsDots"></div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-col">
+                    <div class="footer-logo">
+                        <span class="logo-icon">⚙️</span>
+                        <span class="logo-text">PRO<span>GARAGE</span></span>
+                    </div>
+                    <p>Your trusted partner for professional automotive care since 1998.</p>
+                    <div class="social-links">
+                        <span class="social-icon" aria-hidden="true">f</span>
+                        <span class="social-icon" aria-hidden="true">𝕏</span>
+                        <span class="social-icon" aria-hidden="true">📷</span>
+                        <span class="social-icon" aria-hidden="true">in</span>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="pricing.html">Pricing</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Engine Diagnostics</a></li>
+                        <li><a href="services.html">Oil Change</a></li>
+                        <li><a href="services.html">Brake Repair</a></li>
+                        <li><a href="services.html">AC Service</a></li>
+                        <li><a href="services.html">Wheel Alignment</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li>📞 (555) 123-4567</li>
+                        <li>✉️ info@progarage.com</li>
+                        <li>📍 1234 Auto Boulevard<br>&nbsp;&nbsp;&nbsp;&nbsp;Springfield, IL 62701</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2026 ProGarage. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
