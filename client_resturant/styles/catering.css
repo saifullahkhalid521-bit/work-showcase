@@ -1,0 +1,67 @@
+.catering-hero {
+  padding: 180px 0 100px;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('../assets/images/Page-Banner.webp') no-repeat center center/cover;
+  text-align: center;
+  color: var(--bg-white);
+  position: relative;
+}
+
+.catering-hero h1 {
+  font-size: 4.5rem;
+  color: var(--bg-white);
+  margin-bottom: 1rem;
+}
+
+/* Introduction Section */
+.catering-intro {
+  padding: 80px 0;
+  background-color: var(--bg-white);
+}
+
+.small-line-center {
+  width: 40px;
+  height: 2px;
+  background-color: var(--color-primary);
+  margin: 0 auto 20px;
+}
+
+.intro-subtitle {
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  letter-spacing: 4px;
+  color: var(--color-primary);
+  margin-bottom: 15px;
+  text-transform: uppercase;
+  font-weight: 400;
+}
+
+.intro-main-title {
+  font-family: var(--font-heading);
+  font-size: 3.5rem;
+  color: var(--color-primary);
+  font-weight: 500;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .catering-hero h1 {
+    font-size: 3rem;
+  }
+
+  .intro-main-title {
+    font-size: 2.2rem;
+    letter-spacing: 1px;
+  }
+
+  .intro-subtitle {
+    font-size: 0.8rem;
+    letter-spacing: 2px;
+  }
+}
+
+.catering_boxs {
+  padding-bottom: 5% ;
+}
