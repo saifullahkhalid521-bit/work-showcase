@@ -15,3 +15,8 @@ ProGarage is a website concept for an automotive repair and maintenance business
 ### 3. Gazebo — Restaurant Website
 
 Gazebo is a multi-page restaurant website showcasing an Indian dining brand. Visitors can explore the restaurant story, browse the food menu, learn about catering services, and find restaurant locations. The homepage features a video background, while JavaScript adds responsive mobile navigation, scroll-based visual effects, and interactive page behaviour. The interface also includes a language-switching control. **Technologies:** HTML5, CSS3, and Vanilla JavaScript, with Font Awesome icons and an MP4 hero background video.
+
+### 4. E-Commerce Website
+
+This project is a retail e-commerce storefront that presents products and promotional content in a modern shopping-focused layout. Visitors can explore the store interface, browse product and category sections, and use the responsive navigation to move around the page. JavaScript handles the mobile navigation and other front-end interactions, while CSS provides the visual styling and responsive layout. **Technologies:** HTML5, CSS3, and Vanilla JavaScript, with Font Awesome icons.
+
