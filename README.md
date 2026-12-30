@@ -20,3 +20,7 @@ Gazebo is a multi-page restaurant website showcasing an Indian dining brand. Vis
 
 This project is a retail e-commerce storefront that presents products and promotional content in a modern shopping-focused layout. Visitors can explore the store interface, browse product and category sections, and use the responsive navigation to move around the page. JavaScript handles the mobile navigation and other front-end interactions, while CSS provides the visual styling and responsive layout. **Technologies:** HTML5, CSS3, and Vanilla JavaScript, with Font Awesome icons.
 
+
+### 5. MyStore — Interactive E-Commerce Website
+
+MyStore is a multi-page online store demonstration with product discovery and shopping flows. Users can browse product listings and categories, open individual product details, add items to a cart, adjust quantities, manage a wishlist, and move through the checkout interface. Product and category information is retrieved from the DummyJSON API, while cart and wishlist state are managed in the browser using Local Storage so that saved items persist between visits. GSAP and ScrollTrigger are included for motion effects, and a lightweight Node.js HTTP server is provided for local serving. **Technologies:** HTML5, CSS3, Vanilla JavaScript, DummyJSON API, Fetch API, Local Storage, GSAP, ScrollTrigger, and Node.js.
