@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Customer Login Demo | Urban Bean</title>
+  <meta name="description" content="The Urban Bean customer login page is a frontend demonstration. Explore the cafe website and contact us for enquiries.">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Urban Bean">
+  <meta property="og:title" content="Customer Login Demo | Urban Bean">
+  <meta property="og:description" content="The Urban Bean customer login page is a frontend demonstration. Explore the cafe website and contact us for enquiries.">
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/longin.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body id="top">
+  <nav aria-label="Main navigation">
+      <div class="logo">
+        <img src="media/main_logo.png" alt="Urban Bean coffee shop logo" width="50px">
+        <h2>Urban Bean</h2>
+      </div>
+      
+      <!-- Hamburger Menu Icon -->
+      <button class="hamburger" id="hamburger" type="button" aria-label="Open navigation menu" aria-expanded="false" aria-controls="nav-links">
+        <span></span><span></span><span></span>
+      </button>
+      
+      <ul class="nav-links" id="nav-links">
+        <li> <a href="index.html">Home</a></li>
+        <li> <a href="menu.html">Menu</a></li>
+        <li> <a href="gallery.html">Gallery</a></li>
+        <li> <a href="Address_location.html">Contact</a></li>
+        <li> <a href="#login" aria-current="page">Log In</a></li>
+      </ul>
+    </nav>
+
+
+
+    <div class="log_in" id="login"> 
+
+
+
+      <form class="log_in_form" id="login-form">
+        <h2>Log In</h2>
+        <div class="input_box">
+          <label for="login-username">Username</label>
+          <input id="login-username" name="username" type="text" required autocomplete="username" placeholder="Enter Your Username">
+        </div>
+        <div class="input_box">
+          <label for="login-password">Password</label>
+          <input id="login-password" name="password" type="password" required autocomplete="current-password" placeholder="Password">
+        </div>
+        <div class="remember_me">
+          <label><input type="checkbox" name="remember"> Remember Me</label>
+        </div>
+        <button type="submit" class="btn_login">Log In</button>
+        <div class="register_link">
+          <p>Don't have an account? <span class="register-note">Registration is not available in this demo.</span></p>
+        </div>
+        <p class="form-feedback" id="login-feedback" role="status" aria-live="polite"></p>
+        <p class="form-note">Demo login only — no account authentication is connected.</p>
+      </form>
+
+
+
+
+    </div>
+
+
+
+
+     <footer>
+    <div class="foot_box_one">
+      <div class="foot_image"></div>
+      
+  <div class="foot_icons">
+    <span class="foot_social_icon" role="img" aria-label="Facebook profile not configured"><i class="fa-brands fa-facebook-f"></i></span>
+    <span class="foot_social_icon" role="img" aria-label="Instagram profile not configured"><i class="fa-brands fa-instagram"></i></span>
+    <span class="foot_social_icon" role="img" aria-label="Twitter profile not configured"><i class="fa-brands fa-twitter"></i></span>
+  </div>
+    </div>
+
+    <div class="doughts"></div>
+
+    <div class="foot_box_two">
+      <div class="foot_text"> <a href="Address_location.html" class="foot_feedback">FEEDBACK</a>
+        <p>@URBAN BEAN</p>
+       </div>
+      <div class="foot_goto_top"> 
+        <a href="#top">GO TO TOP</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>

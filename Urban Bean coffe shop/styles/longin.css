@@ -1,0 +1,108 @@
+.log_in{
+  background-image: url("../media/gallery/Gallery_images/1.jpeg");
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding-top: 80px;
+}
+
+
+
+
+.log_in .log_in_form {
+  width: 400px;
+  height: auto;
+  /* margin: auto; */
+  /* margin-top: 50px; */
+  margin: 50px 20px;
+  border-radius: 10px;
+  padding: 20px;
+
+  background: rgba(255, 255, 255, 0.15); /* semi-transparent */
+  backdrop-filter: blur(10px);          /* blur effect */
+  -webkit-backdrop-filter: blur(10px);  /* safari support */
+
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+
+  color:  #ffdead;
+  font-weight: 500;
+
+}
+
+.log_in_form .input_box {
+  display: flex;
+  flex-direction: column;
+  margin: 20px 0px;
+}
+
+.log_in_form .input_box input {
+  padding: 12px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-family: poppins , 'Arial', sans-serif;
+}
+
+.log_in_form .input_box label {
+  font-size: 1.4rem;
+  margin: 10px 0px;
+}
+
+.log_in_form .remember_me {
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  color: white;
+}
+
+.log_in_form .remember_me input {
+  margin-right: 10px;
+}
+
+input[type="checkbox"] {
+  transform: scale(1.5);
+  cursor: pointer;
+}
+
+.log_in_form .btn_login {
+  width: 50%;
+  padding: 15px;
+  background-color: #3e2723;
+  color: #ffdead;
+  border: none;
+  border-radius: 10px;
+  font-size: 1.2rem;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 1px;
+  margin-bottom: 30px;
+}
+
+.log_in_form .btn_login:hover {
+  background-color: #5d4037;
+  transition: all 0.3s ease;
+}
+
+.log_in_form .register_link {
+  font-size: 1.1rem;
+  text-align: center;
+  color: white;
+}
+
+.log_in_form .register_link a {
+  color:  #3e2723;
+  text-decoration: none;
+  font-weight: 600;
+  margin-left: 5px;
+}
+
+.log_in_form .form-feedback { color: #ffdead; min-height: 1.4em; font-size: 0.95rem; }
+.log_in_form .form-note { color: #fff; font-size: 0.82rem; line-height: 1.45; }
+.log_in_form .register-note { color: #fff; }
+.log_in_form input:focus-visible { outline: 3px solid #d4a574; outline-offset: 3px; }
