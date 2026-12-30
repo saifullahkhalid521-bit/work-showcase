@@ -1,0 +1,305 @@
+.location-hero {
+  padding: 180px 0 100px;
+  background: linear-gradient(rgba(0, 0, 0, 0.5), rgba(0, 0, 0, 0.5)),
+    url('../assets/images/Page-Banner.webp') no-repeat center center/cover;
+  text-align: center;
+  color: var(--bg-white);
+  position: relative;
+}
+
+.location-hero h1 {
+  font-size: 4.5rem;
+  color: var(--bg-white);
+  margin-bottom: 1rem;
+}
+
+/* Location Finder Layout */
+.location-finder {
+  background-color: var(--bg-white);
+  padding: 40px 0;
+  /* Reduced vertical padding */
+}
+
+.finder-container {
+  width: 94%;
+  /* Increased width to reduce side padding */
+  max-width: 1700px;
+  margin: 0 auto;
+  height: calc(100vh - 160px);
+  min-height: 800px;
+}
+
+.finder-wrapper {
+  display: flex;
+  height: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  box-shadow: 0 20px 50px rgba(0, 0, 0, 0.1);
+  border: 1px solid #eee;
+}
+
+/* Sidebar Styling */
+.finder-sidebar {
+  width: 450px;
+  height: 100%;
+  padding: 40px 30px;
+  background: var(--bg-white);
+  display: flex;
+  flex-direction: column;
+  z-index: 10;
+  flex-shrink: 0;
+  border-right: 1px solid #eeeeee;
+}
+
+.finder-heading {
+  font-family: var(--font-heading);
+  font-size: 2.2rem;
+  color: #5b1a1a;
+  /* Dark Maroon from image */
+  margin-bottom: 30px;
+  font-weight: 700;
+}
+
+/* Search Box */
+.search-box {
+  position: relative;
+  margin-bottom: 25px;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 14px 45px 14px 20px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 0.95rem;
+  outline: none;
+  background-color: #f9f9f9;
+}
+
+.search-box i {
+  position: absolute;
+  right: 20px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: #999;
+}
+
+/* Action Buttons */
+.finder-actions {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.btn-action {
+  padding: 14px;
+  border: none;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+.btn-position {
+  background-color: var(--bg-white);
+  color: #333;
+  border: 1px solid #333;
+}
+
+.btn-view-all {
+  background-color: #5b1a1a;
+  /* Dark Maroon */
+  color: var(--bg-white);
+}
+
+.btn-view-all:hover {
+  background-color: #3d1111;
+}
+
+/* Filters */
+.finder-filters {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 15px;
+  margin-bottom: 30px;
+}
+
+.filter-select {
+  padding: 12px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  background: #f9f9f9;
+  font-family: var(--font-body);
+  color: #333;
+  outline: none;
+  cursor: pointer;
+}
+
+/* Location List */
+.location-list {
+  flex-grow: 1;
+  overflow-y: auto;
+  padding-right: 15px;
+}
+
+/* Custom Scrollbar */
+.location-list::-webkit-scrollbar {
+  width: 8px;
+}
+
+.location-list::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.location-list::-webkit-scrollbar-thumb {
+  background: #ccc;
+  border-radius: 4px;
+}
+
+/* Location Card */
+.location-card {
+  margin-bottom: 30px;
+}
+
+.card-image img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.card-info h3 {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  color: #5b1a1a;
+  margin-bottom: 15px;
+  font-weight: 700;
+}
+
+.card-info .addr,
+.card-info .hours,
+.card-info .phone {
+  font-size: 0.9rem;
+  color: #666;
+  margin-bottom: 10px;
+  display: flex;
+  gap: 12px;
+  line-height: 1.4;
+}
+
+.card-info i {
+  color: #c5a985;
+  font-size: 1rem;
+  margin-top: 2px;
+}
+
+.btn-book {
+  width: 100%;
+  margin-top: 10px;
+  padding: 14px;
+  background-color: #5b1a1a;
+  color: var(--bg-white);
+  border: none;
+  border-radius: 6px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.btn-book:hover {
+  background-color: #3d1111;
+}
+
+/* Map Section */
+.finder-map {
+  flex-grow: 1;
+  height: 100%;
+}
+
+/* Responsive */
+@media (max-width: 950px) {
+  .location-finder {
+    height: auto;
+  }
+
+  .finder-container {
+    height: auto;
+    min-height: auto;
+  }
+
+  .finder-wrapper {
+    flex-direction: column;
+    height: auto;
+  }
+
+  .finder-sidebar {
+    width: 100%;
+    height: auto;
+    padding: 30px 20px;
+  }
+
+  .location-list {
+    max-height: none;
+    overflow-y: visible;
+  }
+
+  .finder-map {
+    height: 500px;
+    width: 100%;
+    margin-top: 20px;
+  }
+}
+
+/* Functional location finder additions */
+.location-card[hidden] { display: none !important; }
+.location-status {
+  min-height: 1.4em;
+  margin: -12px 0 18px;
+  color: #5b1a1a;
+  font-size: 0.88rem;
+  line-height: 1.5;
+}
+.btn-book {
+  display: block;
+  text-align: center;
+  text-decoration: none;
+}
+.directions-link {
+  display: inline-block;
+  margin-top: 12px;
+  color: #5b1a1a;
+  font-weight: 600;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.location-card { min-width: 0; }
+.finder-map iframe { display: block; min-height: 100%; }
+.search-box input, .filter-select { min-width: 0; max-width: 100%; }
+@media (max-width: 950px) {
+  .finder-container { width: 100%; }
+  .finder-wrapper { border-radius: 0; }
+  .finder-sidebar { min-width: 0; }
+  .location-list { max-height: 650px; }
+  .finder-map { height: 360px; min-height: 360px; }
+}
+@media (max-width: 560px) {
+  .location-hero { padding: 130px 18px 70px; }
+  .location-hero h1 { font-size: clamp(2.2rem, 9vw, 3rem); }
+  .finder-sidebar { padding: 24px 16px; }
+  .finder-heading { font-size: 1.8rem; }
+  .finder-actions, .finder-filters { grid-template-columns: 1fr; gap: 10px; }
+  .card-image img { height: 190px; }
+  .card-info h3 { font-size: 1.25rem; }
+  .location-list { padding-right: 0; }
+}

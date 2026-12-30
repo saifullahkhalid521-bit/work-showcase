@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gazebo Menu | Authentic Indian Cuisine</title>
+    <meta name="description" content="Explore the Gazebo menu featuring Indian delicacies, classic recipes and carefully prepared dishes for a memorable dining experience.">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="Gazebo Restaurant">
+    <meta property="og:title" content="Gazebo Menu | Authentic Indian Cuisine">
+    <meta property="og:description" content="Explore the Gazebo menu featuring Indian delicacies, classic recipes and carefully prepared dishes for a memorable dining experience.">
+    <meta property="og:image" content="assets/images/home_page_images/main_logo.png">
+
+    <link rel="stylesheet" href="styles/style.css">
+    <link rel="stylesheet" href="styles/menu.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container navbar">
+            <a href="index.html" class="brand-logo">
+                <img src="assets/images/home_page_images/main_logo.png" alt="Gazebo Logo">
+            </a>
+            <button type="button" class="mobile-toggle" aria-label="Open navigation" aria-expanded="false" aria-controls="site-navigation">
+                <span class="bar"></span>
+                <span class="bar closure"></span>
+                <span class="bar"></span>
+            </button>
+            <nav id="site-navigation" aria-label="Main navigation">
+                <ul class="nav-links">
+                    <li><a href="index.html" class="nav-link" data-i18n="nav_home">Home</a></li>
+                    <li><a href="menu.html" class="nav-link" data-i18n="nav_menu">Menu</a></li>
+                    <li><a href="about.html" class="nav-link" data-i18n="nav_about">About Us</a></li>
+                    <li><a href="catering.html" class="nav-link" data-i18n="nav_catering">Catering</a></li>
+                    <li><a href="locations.html" class="nav-link" data-i18n="nav_locations">Locations</a></li>
+                    <li><a href="javascript:void(0)" class="nav-link" id="lang-switcher" data-i18n="lang_btn">عربي</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="menu-hero" id="menu-head">
+            <div class="container">
+                <h1 data-i18n="nav_menu">Menu</h1>
+                <!-- <p class="menu-description" data-i18n="menu_desc_section">
+                    Gazebo offers an extensive menu, consisting of an array of delectable delicacies inspired by timeless recipes.
+                </p> -->
+            </div>
+        </section>
+
+        <div class="menu-actions-bar">
+            <div class="container">
+                <div class="menu-actions">
+                    <a href="https://www.gazebo.ae/wp-content/uploads/2025/10/GazeboMenu.pdf" class="btn-outline dark" target="_blank">
+                        <i class="fas fa-file-pdf"></i> <span data-i18n="cta_btn">Download Menu</span>
+                    </a>
+                    <a href="https://www.gazebo.ae/wp-content/uploads/2025/05/Gazebo-Food-Allergens-Menu.pdf" class="btn-outline dark" target="_blank">
+                        <i class="fas fa-info-circle"></i> <span>Food Allergens</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <div class="category-nav-wrapper">
+            <div class="container">
+                <nav class="category-nav">
+                    <a href="#beverages" class="category-link active">Beverages</a>
+                    <a href="#salads-raitas" class="category-link">Salads & Raitas</a>
+                    <a href="#shorba" class="category-link">Shorba</a>
+                    <a href="#starters" class="category-link">Starters</a>
+                    <a href="#main-course" class="category-link">Main Course</a>
+                    <a href="#biryani" class="category-link">Biryani</a>
+                    <a href="#desserts" class="category-link">Desserts</a>
+                </nav>
+            </div>
+        </div>
+
+        
+
+        <div class="container">
+            <!-- Beverages -->
+            <section id="beverages" class="menu-section">
+                <h2 class="section-title">Beverages</h2>
+                <div class="menu-items-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/05/Milkshakes-700x456.jpg" alt="Milk Shakes"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Milk Shakes</h5>
+                            <p class="item-desc">Dry Fruit, Badam Pista, Mango, Strawberry, Apple, Watermelon, Banana, Chocolate, Vanilla, Rose</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 24.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/05/Fresh-Fruit-Juices-700x456.jpg" alt="Fresh Fruit Juices"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Fresh Fruit Juices</h5>
+                            <p class="item-desc">Mango, Pomegranate, Cocktail, Orange, Watermelon, Pineapple, Black Grapes, Apple, Carrot, Lemon Mint</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 22.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/05/Royal-Falooda-700x456.jpg" alt="Royal Falooda"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Royal Falooda</h5>
+                            <p class="item-desc">A concoction made of milk, rose syrup and vermicelli, served in a tall glass topped with a scoop of vanilla ice cream.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 22.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/05/Kesar-Pista-Lassi-700x456.jpg" alt="Kesar Pista Lassi"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Kesar Pista Lassi</h5>
+                            <p class="item-desc">Traditional yogurt-based drink flavored with saffron and pistachios.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 20.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Salads & Raitas -->
+            <section id="salads-raitas" class="menu-section">
+                <h2 class="section-title">Salads & Raitas</h2>
+                <div class="menu-items-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/10/Murgh-Tikka-Salad-700x456.webp" alt="Murgh Tikka Salad"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Murgh Tikka Salad</h5>
+                            <p class="item-desc">Succulent pieces of chicken tikka tossed with fresh garden greens and house dressing.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 25.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/10/Fattoush-700x456.webp" alt="Fattoush"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Fattoush</h5>
+                            <p class="item-desc">A Levantine salad made from toasted or fried pieces of khubz combined with mixed greens.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 18.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2024/08/ROCKET-ANAR-RAITA-700x456.webp" alt="Rocket Anar Raita"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Rocket Anar Raita</h5>
+                            <p class="item-desc">A refreshing yogurt dip with rocket leaves and pomegranate seeds.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 12.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/10/Boondi-Raita-700x456.webp" alt="Veg/Boondi Raita"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Veg/Boondi Raita</h5>
+                            <p class="item-desc">Classic yogurt dip with spiced chickpea flour droplets or mixed vegetables.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 10.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Shorba -->
+            <section id="shorba" class="menu-section">
+                <h2 class="section-title">Shorba</h2>
+                <div class="menu-items-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2024/10/GOSHT-YAKHNI-SHORBA-700x456.webp" alt="Gosht Yakhni Shorba"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Gosht Yakhni Shorba</h5>
+                            <p class="item-desc">A rich and flavorful lamb broth infused with aromatic spices.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 22.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/04/Dum-Murgh-Shorba-700x456.jpg" alt="Dum Murgh Shorba"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Dum Murgh Shorba</h5>
+                            <p class="item-desc">Slow-cooked chicken soup with a blend of traditional Indian spices.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 18.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/04/Tamatar-Shorba-700x456.jpg" alt="Tamatar Shorba"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Tamatar Shorba</h5>
+                            <p class="item-desc">A tangy tomato soup tempered with cumin and fresh coriander.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 15.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Starters -->
+            <section id="starters" class="menu-section">
+                <h2 class="section-title">Starters</h2>
+                <div class="menu-items-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/10/Samosa-Platter-2-700x456.webp" alt="Samosa Platter"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Samosa Platter</h5>
+                            <p class="item-desc">A selection of mini samosas with various savory fillings.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 28.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/04/Tandoori-Murgh-700x456.webp" alt="Tandoori Murgh"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Tandoori Murgh</h5>
+                            <p class="item-desc">Whole chicken marinated in yogurt and spices, grilled in a tandoor.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 45.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/04/Murgh-Malai-Kabab-700x456.webp" alt="Murgh Malai Kabab"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Murgh Malai Kabab</h5>
+                            <p class="item-desc">Creamy chicken kebabs marinated with cheese and cardamom.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 42.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2024/09/RAAN-E-SIKANDARI-700x456.webp" alt="Raan-e-Sikandari"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Raan-e-Sikandari</h5>
+                            <p class="item-desc">Leg of lamb marinated overnight and slow-roasted to perfection.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 120.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Main Course -->
+            <section id="main-course" class="menu-section">
+                <h2 class="section-title">Main Course</h2>
+                <div class="menu-items-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/04/Murgh-Maskawala-700x456.webp" alt="Murgh Maskawala"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Murgh Maskawala</h5>
+                            <p class="item-desc">Tender chicken cooked in a rich, buttery tomato gravy with cream and fenugreek.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 48.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2024/03/GOSHT-ROGANJOSH.webp" alt="Gosht Roganjosh"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Gosht Roganjosh</h5>
+                            <p class="item-desc">A classic Kashmiri lamb dish cooked with yogurt and a blend of traditional spices.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 55.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2024/10/PANEER-MAKHNI-700x456.webp" alt="Paneer Makhni"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Paneer Makhni</h5>
+                            <p class="item-desc">Cottage cheese cubes simmered in a velvety tomato and butter sauce.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 38.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/04/Dal-Makhni-700x456.jpg" alt="Dal Makhni"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Dal Makhni</h5>
+                            <p class="item-desc">Black lentils slow-cooked overnight with cream, butter, and tomatoes.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 32.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Biryani -->
+            <section id="biryani" class="menu-section">
+                <h2 class="section-title">Biryani</h2>
+                <div class="menu-items-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="assets/images/home_page_images/handi_biriyani_png.webp" alt="Lucknowi Mutton Biryani"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Lucknowi Mutton Biryani</h5>
+                            <p class="item-desc">Fragrant basmati rice and tender mutton pieces cooked in the traditional Awadhi style.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 62.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="assets/images/home_page_images/cuisine_chicken.png" alt="Hyderabadi Chicken Biryani"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Hyderabadi Chicken Biryani</h5>
+                            <p class="item-desc">A spicy and aromatic rice dish made with marinated chicken and saffron.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 52.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/04/EGG-MASALA-BIRYANI-700x456.webp" alt="Egg Masala Biryani"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Egg Masala Biryani</h5>
+                            <p class="item-desc">Basmati rice flavored with spices and layered with masala-coated boiled eggs.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 42.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/02/SUBZI-HYDERABADI-BIRYANI.webp" alt="Subzi Hyderabadi Biryani"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Subzi Hyderabadi Biryani</h5>
+                            <p class="item-desc">A wholesome medley of seasonal vegetables and rice cooked with Hyderabadi spices.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 38.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Desserts -->
+            <section id="desserts" class="menu-section">
+                <h2 class="section-title">Desserts</h2>
+                <div class="menu-items-grid">
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/04/Kesar-Rasmalai-700x456.jpg" alt="Kesar Rasmalai"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Kesar Rasmalai</h5>
+                            <p class="item-desc">Soft cottage cheese patties soaked in saffron-flavored sweetened milk.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 20.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/10/Zafrani-Pista-Firni-700x456.webp" alt="Zafrani Pista Firni"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Zafrani Pista Firni</h5>
+                            <p class="item-desc">A creamy rice pudding infused with saffron and garnished with pistachios.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 18.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2025/04/Bharwan-Gulab-Jamun-700x456.jpg" alt="Bharwan Gulab Jamun"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Bharwan Gulab Jamun</h5>
+                            <p class="item-desc">Golden fried milk dumplings stuffed with nuts and soaked in sugar syrup.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 18.00</span>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-card">
+                        <div class="menu-card-img"><img src="https://www.gazebo.ae/wp-content/uploads/2024/10/KESAR-PISTA-MATKA-KULFI-700x456.webp" alt="Kesar Pista Matka Kulfi"></div>
+                        <div class="menu-card-info">
+                            <h5 class="item-title">Kesar Pista Matka Kulfi</h5>
+                            <p class="item-desc">Traditional Indian ice cream flavored with saffron and pistachios, served in a clay pot.</p>
+                            <div class="item-footer">
+                                <span class="item-price">AED 22.00</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- Footer -->
+    <footer id="contact" class="footer">
+        <div class="container">
+            <div class="footer-top">
+                <div class="footer-logo">
+                    <img src="assets/images/home_page_images/z-logopng.png" alt="Gazebo Logo">
+                </div>
+                <div class="social-links">
+                    <a href="https://facebook.com" target="_blank"><i class="fab fa-facebook-f"></i></a>
+                    <a href="https://instagram.com" target="_blank"><i class="fab fa-instagram"></i></a>
+                    <a href="https://youtube.com" target="_blank"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-divider"></div>
+            <div class="footer-bottom">
+                <div class="footer-info-col">
+                    <div class="footer-nav-links">
+                        <a href="#" data-i18n="footer_feedback">Feedback</a>
+                        <a href="#" data-i18n="footer_gift">Gift Voucher</a>
+                    </div>
+                    <p class="copyright" data-i18n="footer_copyright">&copy; Gazebo Restaurant</p>
+                </div>
+                <div class="back-to-top">
+                    <a href="#menu-head" data-i18n="footer_back_to_top">BACK TO TOP</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="scripts/main.js"></script>
+    <script src="scripts/menu.js"></script>
+</body>
+</html>
