@@ -40,3 +40,8 @@ Urban Bean is a coffee shop website designed to give visitors an inviting online
 - **Local development:** lightweight Node.js HTTP server included with MyStore
 
 
+## Notes
+
+- These projects are demonstrations and portfolio work. Sample business details, product data, property listings, testimonials, and other placeholder content should be reviewed and replaced before being used for a real business.
+- MyStore uses the DummyJSON API for sample product data. It is a front-end demonstration; the included Node.js server serves project files and does not provide a production e-commerce backend or payment processing.
+- Forms and enquiry interfaces should not be assumed to send or store real submissions unless connected to a backend or form service.
