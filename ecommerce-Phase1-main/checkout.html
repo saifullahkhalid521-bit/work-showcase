@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Secure Checkout | MyStore</title>
+  <meta name="description" content="Complete your purchase securely with encrypted checkout, fast shipping, and guaranteed satisfaction.">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+  <div id="navbar-placeholder"></div>
+
+  <main>
+    <!-- Checkout Steps Indicator -->
+    <div class="checkout-steps-bar">
+      <div class="step-item">
+        <span class="step-num"><i class="fa-solid fa-check"></i></span>
+        <span>Cart Review</span>
+      </div>
+      <span style="color: var(--border-color); font-size: 18px;">&mdash;</span>
+      <div class="step-item active">
+        <span class="step-num">2</span>
+        <span>Shipping & Payment</span>
+      </div>
+      <span style="color: var(--border-color); font-size: 18px;">&mdash;</span>
+      <div class="step-item">
+        <span class="step-num">3</span>
+        <span>Order Confirmation</span>
+      </div>
+    </div>
+
+    <div class="checkout-container">
+      <!-- Left: Checkout Forms -->
+      <div class="checkout-form-section">
+        <div class="checkout-section-header">
+          <i class="fa-solid fa-address-card" style="color: var(--primary); font-size: 20px;"></i>
+          <h2>Shipping & Customer Details</h2>
+        </div>
+
+        <form id="checkout-form">
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="fullName">Full Name</label>
+              <input type="text" id="fullName" name="fullName" placeholder="Sarah Jenkins" required>
+            </div>
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="sarah@example.com" required>
+            </div>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="phone">Phone Number</label>
+              <input type="tel" id="phone" name="phone" placeholder="+1 (555) 019-2834" required>
+            </div>
+            <div class="form-group">
+              <label for="city">City</label>
+              <input type="text" id="city" name="city" placeholder="San Francisco" required>
+            </div>
+          </div>
+
+          <div class="form-group">
+            <label for="address">Street Address</label>
+            <input type="text" id="address" name="address" placeholder="742 Evergreen Terrace, Suite 10" required>
+          </div>
+
+          <div class="form-grid-2">
+            <div class="form-group">
+              <label for="zip">ZIP / Postal Code</label>
+              <input type="text" id="zip" name="zip" placeholder="94107" required>
+            </div>
+            <div class="form-group">
+              <label for="country">Country</label>
+              <select id="country" name="country">
+                <option value="US">United States</option>
+                <option value="CA">Canada</option>
+                <option value="UK">United Kingdom</option>
+                <option value="AU">Australia</option>
+                <option value="DE">Germany</option>
+                <option value="GLOBAL">Other / International</option>
+              </select>
+            </div>
+          </div>
+
+          <!-- Payment Method Selection -->
+          <div style="margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--border-subtle);">
+            <div class="checkout-section-header" style="margin-bottom: 16px;">
+              <i class="fa-solid fa-credit-card" style="color: var(--primary); font-size: 20px;"></i>
+              <h2>Select Payment Method</h2>
+            </div>
+
+            <div class="payment-methods-grid">
+              <div class="payment-card selected" data-method="card">
+                <i class="fa-solid fa-credit-card"></i>
+                <span>Credit / Debit</span>
+              </div>
+              <div class="payment-card" data-method="apple">
+                <i class="fa-brands fa-apple"></i>
+                <span>Apple / Google Pay</span>
+              </div>
+              <div class="payment-card" data-method="cod">
+                <i class="fa-solid fa-money-bill-wave"></i>
+                <span>Cash on Delivery</span>
+              </div>
+            </div>
+
+            <!-- Card Inputs Mock -->
+            <div id="cardInputsBox">
+              <div class="form-group">
+                <label for="cardNum">Card Number</label>
+                <input type="text" id="cardNum" placeholder="•••• •••• •••• 4242" value="•••• •••• •••• 4242">
+              </div>
+              <div class="form-grid-2">
+                <div class="form-group">
+                  <label for="cardExp">Expiry Date</label>
+                  <input type="text" id="cardExp" placeholder="MM/YY" value="08/28">
+                </div>
+                <div class="form-group">
+                  <label for="cardCvc">CVC / Security Code</label>
+                  <input type="text" id="cardCvc" placeholder="CVC" value="312">
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div id="form-error" class="form-error" style="display: none;"></div>
+
+          <button type="submit" id="submitOrderBtn" class="btn btn-primary btn-lg" style="width: 100%; margin-top: 20px;">
+            <i class="fa-solid fa-lock"></i> Authorize & Place Order
+          </button>
+        </form>
+      </div>
+
+      <!-- Right: Sticky Order Summary -->
+      <div class="checkout-summary-section">
+        <div class="checkout-section-header">
+          <i class="fa-solid fa-receipt" style="color: var(--primary); font-size: 20px;"></i>
+          <h2>Order Summary</h2>
+        </div>
+
+        <div id="order-summary">
+          <p class="loading-message">Calculating summary...</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Celebration Screen (Order Placed) -->
+    <div id="order-confirmation" style="display: none;"></div>
+  </main>
+
+  <div id="footer-placeholder"></div>
+
+  <!-- GSAP & ScrollTrigger -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+  <!-- Scripts -->
+  <script src="js/utils.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/cart.js"></script>
+  <script src="js/checkout.js"></script>
+  <script src="js/loadNav.js"></script>
+</body>
+</html>
