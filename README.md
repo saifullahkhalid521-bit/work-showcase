@@ -30,3 +30,13 @@ MyStore is a multi-page online store demonstration with product discovery and sh
 
 Urban Bean is a coffee shop website designed to give visitors an inviting online experience and make it easy to explore the café. Visitors can browse the coffee menu, view the gallery, find location and contact information, and access a customer login demo page. The site uses responsive navigation and JavaScript-powered interface behaviour, including gallery interactions and page enhancements. **Technologies:** HTML5, CSS3, and Vanilla JavaScript, with Font Awesome for icons.
 
+## Technologies & Concepts
+
+- **Core:** HTML5, CSS3, and Vanilla JavaScript
+- **Responsive design:** layouts and navigation adapted for different screen sizes
+- **JavaScript interactions:** menus, filters, search, galleries, sliders, and form feedback
+- **Browser storage and APIs:** Local Storage and Fetch API in MyStore
+- **Animation:** GSAP, ScrollTrigger, Intersection Observer, and Lenis where used
+- **Local development:** lightweight Node.js HTTP server included with MyStore
+
+
