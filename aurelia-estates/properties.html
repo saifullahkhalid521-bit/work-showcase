@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f5f0">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aurelia Estates">
+  <meta property="og:title" content="Properties — Aurelia Estates">
+  <meta property="og:description" content="Explore considered homes and exceptional properties with Aurelia Estates.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Properties — Aurelia Estates">
+  <meta name="twitter:description" content="Explore considered homes and exceptional properties with Aurelia Estates.">
+  <meta name="description" content="Explore considered homes and exceptional properties with Aurelia Estates.">
+  <title>Properties — Aurelia Estates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/properties.css">
+  <link rel="stylesheet" href="css/site-enhancements.css">
+</head>
+<body class="listing-page">
+  <header class="site-header listing-header" id="top">
+    <a class="brand" href="index.html" aria-label="Aurelia Estates home"><span class="brand-symbol">A</span><span>AURELIA <small>ESTATES</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link active" href="properties.html">Properties</a><a class="nav-link" href="about.html">Our story</a><a class="nav-link" href="journal.html">Journal</a><a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <a class="header-cta" href="contact.html">Let’s talk <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main>
+    <section class="listing-hero">
+      <div class="listing-hero-inner">
+        <p class="eyebrow"><span></span> THE AURELIA COLLECTION</p>
+        <h1>Find somewhere<br><em>to call yours.</em></h1>
+        <p>Explore homes selected for their character, considered details<br class="desktop-break"> and the way they make everyday living feel exceptional.</p>
+        <div class="listing-hero-foot"><span>CURATED HOMES</span><span>DISCOVER YOUR NEXT CHAPTER ↓</span></div>
+      </div>
+    </section>
+
+    <section class="listing-section">
+      <div class="listing-topline">
+        <div><p class="section-kicker"><span>01</span> EXPLORE THE COLLECTION</p><h2>Homes worth<br><em>coming home to.</em></h2></div>
+        <p class="listing-intro">A considered collection of homes in places<br>we think you’ll love to live.</p>
+      </div>
+
+      <div class="filter-panel" aria-label="Property filters">
+        <div class="filter-search">
+          <label for="property-search">SEARCH</label>
+          <div class="search-input-wrap"><span>⌕</span><input id="property-search" type="search" placeholder="Try a location or property name"></div>
+        </div>
+        <div class="filter-field">
+          <label for="location-filter">LOCATION</label>
+          <select id="location-filter"><option value="">All locations</option></select>
+        </div>
+        <div class="filter-field">
+          <label for="type-filter">PROPERTY TYPE</label>
+          <select id="type-filter"><option value="">All types</option><option>Apartment</option><option>House</option><option>Villa</option></select>
+        </div>
+        <div class="filter-field price-filter">
+          <label for="price-filter">MAXIMUM PRICE</label>
+          <select id="price-filter">
+            <option value="">Any budget</option>
+            <option value="20000000">Up to ₹2 Cr</option>
+            <option value="30000000">Up to ₹3 Cr</option>
+            <option value="40000000">Up to ₹4 Cr</option>
+            <option value="50000000">Up to ₹5 Cr</option>
+          </select>
+        </div>
+        <button class="clear-filters" id="clear-filters" type="button">Reset filters <span>↺</span></button>
+      </div>
+
+      <div class="results-toolbar">
+        <p id="results-count" aria-live="polite">Showing all properties</p>
+        <label class="sort-control" for="sort-filter">SORT BY
+          <select id="sort-filter"><option value="featured">Featured</option><option value="price-asc">Price: low to high</option><option value="price-desc">Price: high to low</option><option value="name">Name: A to Z</option></select>
+        </label>
+      </div>
+      <div class="listing-grid" id="property-list" aria-live="polite"></div>
+      <div class="empty-state" id="empty-state" hidden><span>⌕</span><h3>No homes found.</h3><p>Try adjusting your search or clearing a filter.</p><button type="button" id="empty-reset">Clear all filters</button></div>
+    </section>
+
+    <section class="listing-cta">
+      <p class="eyebrow">CAN’T FIND WHAT YOU’RE LOOKING FOR?</p>
+      <h2>Some places are<br><em>yet to be found.</em></h2>
+      <a class="light-link" href="index.html#contact">Tell us what you need <span>↗</span></a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-symbol">A</span><span>AURELIA <small>ESTATES</small></span></a>
+    <p>Thoughtfully finding<br>where life happens.</p>
+    <div class="footer-bottom"><span>© 2026 AURELIA ESTATES</span><span>MADE WITH INTENTION.</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/properties.js"></script>
+<script src="js/site-enhancements.js"></script>
+</body>
+</html>

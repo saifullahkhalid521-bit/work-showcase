@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f5f0">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Aurelia Estates">
+  <meta property="og:title" content="Property Details — Aurelia Estates">
+  <meta property="og:description" content="Explore property details, photos and enquiry information with Aurelia Estates.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Property Details — Aurelia Estates">
+  <meta name="twitter:description" content="Explore property details, photos and enquiry information with Aurelia Estates.">
+  <meta name="description" content="Explore property details with Aurelia Estates.">
+  <title>Property Details — Aurelia Estates</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <link rel="stylesheet" href="css/property-details.css">
+  <link rel="stylesheet" href="css/site-enhancements.css">
+</head>
+<body class="detail-page">
+  <header class="site-header detail-header" id="top">
+    <a class="brand" href="index.html" aria-label="Aurelia Estates home"><span class="brand-symbol">A</span><span>AURELIA <small>ESTATES</small></span></a>
+    <nav class="desktop-nav" aria-label="Main navigation">
+      <a class="nav-link" href="index.html">Home</a><a class="nav-link active" href="properties.html">Properties</a><a class="nav-link" href="about.html">Our story</a><a class="nav-link" href="journal.html">Journal</a><a class="nav-link" href="contact.html">Contact</a>
+    </nav>
+    <a class="header-cta" href="#property-enquiry">Enquire now <span>↗</span></a>
+    <button class="menu-toggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+  </header>
+
+  <main id="detail-content">
+    <section class="detail-hero">
+      <div class="detail-hero-top"><a href="properties.html">← Back to properties</a><span id="detail-status">SELECTED PROPERTY</span></div>
+      <div class="detail-heading"><div><p class="eyebrow">AURELIA ESTATES PRESENTS</p><h1 id="detail-title">A considered home.</h1><p class="detail-location" id="detail-location"></p></div><div class="detail-price" id="detail-price"></div></div>
+      <div class="gallery" id="property-gallery">
+        <button class="gallery-main" id="gallery-main" type="button" aria-label="Open property photo in fullscreen"><img id="main-image" src="" alt=""></button>
+        <div class="gallery-side" id="gallery-thumbnails"></div>
+        <button class="gallery-view-all" id="view-all-photos" type="button">VIEW ALL PHOTOS <span>↗</span></button>
+      </div>
+    </section>
+
+    <section class="detail-body">
+      <div class="detail-main">
+        <div class="detail-overview">
+          <p class="section-kicker"><span>01</span> THE PROPERTY</p>
+          <h2>A place with<br><em>room to feel at home.</em></h2>
+          <p class="property-description" id="detail-description"></p>
+        </div>
+        <div class="spec-grid" id="spec-grid"></div>
+        <div class="detail-amenities">
+          <p class="section-kicker"><span>02</span> THE DETAILS</p>
+          <h2>Thoughtful <em>comforts.</em></h2>
+          <ul id="amenities-list"></ul>
+        </div>
+        <div class="property-facts">
+          <p class="section-kicker"><span>03</span> PROPERTY INFORMATION</p>
+          <div class="facts-list" id="facts-list"></div>
+        </div>
+      </div>
+      <aside class="enquiry-card" id="property-enquiry">
+        <p class="eyebrow">TAKE THE NEXT STEP</p>
+        <h3>Could this be<br><em>your somewhere?</em></h3>
+        <p class="enquiry-intro">Ask us a question or arrange a private viewing. Our team would love to help.</p>
+        <form id="property-enquiry-form">
+          <label for="enquiry-name">YOUR NAME</label><input id="enquiry-name" name="name" placeholder="Name" required>
+          <label for="enquiry-email">EMAIL ADDRESS</label><input id="enquiry-email" name="email" type="email" placeholder="Email" required>
+          <label for="enquiry-phone">PHONE NUMBER</label><input id="enquiry-phone" name="phone" type="tel" placeholder="Phone (optional)">
+          <label for="enquiry-message">MESSAGE</label><textarea id="enquiry-message" name="message" rows="3">I’m interested in this property. Please share more details.</textarea>
+          <button class="submit-button" type="submit">Send enquiry <span>↗</span></button>
+          <p class="form-message" id="detail-form-message" role="status"></p>
+        </form>
+        <div class="agent-note"><span class="agent-avatar">A</span><div><strong>Aurelia Client Team</strong><small>Here to help you find your place</small></div></div>
+      </aside>
+    </section>
+
+    <section class="related-section">
+      <div class="related-heading"><div><p class="section-kicker"><span>04</span> KEEP EXPLORING</p><h2>More places to<br><em>fall for.</em></h2></div><a class="text-link" href="properties.html">Explore all properties <span>↗</span></a></div>
+      <div class="related-grid" id="related-properties"></div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lightbox-close" id="lightbox-close" aria-label="Close gallery">×</button>
+    <button class="lightbox-arrow lightbox-prev" id="lightbox-prev" aria-label="Previous image">←</button>
+    <img id="lightbox-image" src="" alt="Property gallery image">
+    <button class="lightbox-arrow lightbox-next" id="lightbox-next" aria-label="Next image">→</button>
+    <span class="lightbox-counter" id="lightbox-counter"></span>
+  </div>
+
+  <footer class="footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-symbol">A</span><span>AURELIA <small>ESTATES</small></span></a>
+    <p>Thoughtfully finding<br>where life happens.</p>
+    <div class="footer-bottom"><span>© 2026 AURELIA ESTATES</span><span>MADE WITH INTENTION.</span><a href="#top">BACK TO TOP ↑</a></div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@studio-freight/lenis@1.0.42/dist/lenis.min.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/property-details.js"></script>
+<script src="js/site-enhancements.js"></script>
+</body>
+</html>

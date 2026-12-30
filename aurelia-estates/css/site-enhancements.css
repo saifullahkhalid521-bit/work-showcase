@@ -1,0 +1,160 @@
+/* Site-wide polish — Aurelia Estates */
+.site-header,
+.site-header.inner-header,
+.site-header.listing-header,
+.site-header.detail-header {
+  background: rgba(000, 000, 000, 0.2);
+  color: #fff;
+  border-bottom: 1px solid rgba(255, 255, 255, .2);
+  box-shadow: 0 9px 30px rgba(13, 24, 17, .10);
+  -webkit-backdrop-filter: blur(20px) saturate(120%);
+  backdrop-filter: blur(20px) saturate(120%);
+  border-radius: 100px;
+}
+
+.site-header .nav-link {
+  color: rgba(255, 255, 255, .84);
+  text-shadow: 0 1px 8px rgba(0, 0, 0, .12);
+}
+.site-header .nav-link:hover,
+.site-header .nav-link.active { color: #fff; }
+.site-header .brand-symbol { border-color: rgba(255,255,255,.72); }
+.site-header .header-cta {
+  border-color: rgba(255,255,255,.62);
+  background: rgba(255,255,255,.07);
+  transition: background .25s ease, border-color .25s ease, transform .25s ease;
+}
+.site-header .header-cta:hover {
+  background: rgba(255,255,255,.16);
+  border-color: rgba(255,255,255,.9);
+  transform: translateY(-1px);
+}
+
+/* Consistent custom appearance for native select controls. The operating system
+   still controls the opened option popup in some browsers. */
+select:not([multiple]) {
+  -webkit-appearance: none;
+  appearance: none;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%235b695d' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 38px;
+  cursor: pointer;
+  transition: border-color .22s ease, box-shadow .22s ease, background-color .22s ease;
+}
+.filter-field select,
+.sort-control select,
+.field select {
+  border: 1px solid rgba(52,72,60,.18);
+  border-radius: 11px;
+  background-color: rgba(255,255,255,.72);
+  padding: 13px 40px 13px 14px;
+  color: var(--ink);
+  box-shadow: 0 3px 12px rgba(32,37,33,.035);
+}
+.sort-control select { min-width: 158px; }
+.filter-field select:hover,
+.sort-control select:hover,
+.field select:hover {
+  border-color: rgba(52,72,60,.42);
+  background-color: #fff;
+}
+select:focus-visible {
+  outline: none;
+  border-color: var(--green) !important;
+  box-shadow: 0 0 0 3px rgba(52,72,60,.12);
+}
+select option { background: #fff; color: #202521; }
+.contact-form select {
+  background-color: rgba(255,255,255,.07);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 12 12'%3E%3Cpath d='m2 4 4 4 4-4' fill='none' stroke='%23e5e9e3' stroke-width='1.25' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  border: 1px solid rgba(255,255,255,.2);
+  border-radius: 9px;
+  padding: 13px 38px 13px 12px;
+}
+
+/* Filtering feedback: a short fade-out followed by staggered card entrances. */
+.listing-grid {
+  opacity: 1;
+  transform: translateY(0);
+  transition: opacity .16s ease, transform .16s ease;
+}
+.listing-grid.is-filtering {
+  opacity: 0;
+  transform: translateY(7px);
+}
+.listing-grid.is-filtered .listing-card {
+  animation: listingCardReveal .42s both cubic-bezier(.2,.7,.2,1);
+}
+.listing-grid.is-filtered .listing-card:nth-child(2) { animation-delay: .035s; }
+.listing-grid.is-filtered .listing-card:nth-child(3) { animation-delay: .07s; }
+.listing-grid.is-filtered .listing-card:nth-child(4) { animation-delay: .105s; }
+.listing-grid.is-filtered .listing-card:nth-child(5) { animation-delay: .14s; }
+.listing-grid.is-filtered .listing-card:nth-child(6) { animation-delay: .175s; }
+@keyframes listingCardReveal {
+  from { opacity:  0; transform: translateY(13px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Journal results receive the same subtle transition when category/search changes. */
+.journal-grid.is-filtering,
+#journal-featured.is-filtering {
+  opacity: 0;
+  transform: translateY(7px);
+}
+.journal-grid,
+#journal-featured {
+  transition: opacity .16s ease, transform .16s ease;
+}
+.journal-grid.is-filtered .journal-card {
+  animation: listingCardReveal .42s both cubic-bezier(.2,.7,.2,1);
+}
+
+@media (max-width: 650px) {
+  .site-header .desktop-nav {
+    background: rgba(31,47,37,.88);
+    border-top: 1px solid rgba(255,255,255,.12);
+    box-shadow: 0 16px 28px rgba(13,24,17,.16);
+    -webkit-backdrop-filter: blur(20px) saturate(145%);
+    backdrop-filter: blur(20px) saturate(145%);
+  }
+  .site-header .menu-toggle span { background: #fff; }
+  .filter-field select,
+  .sort-control select,
+  .field select { min-height: 44px; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .listing-grid,
+  .journal-grid,
+  #journal-featured { transition: none !important; }
+  .listing-grid.is-filtered .listing-card,
+  .journal-grid.is-filtered .journal-card { animation: none !important; }
+}
+
+
+/* Accessibility polish: visible keyboard focus and consistent image rendering. */
+:where(a, button, input, textarea, select, [tabindex]):focus-visible {
+  outline: 2px solid #b78a4b;
+  outline-offset: 4px;
+}
+img {
+  max-width: 100%;
+}
+img[loading="lazy"] {
+  content-visibility: auto;
+}
+.form-message:empty {
+  display: none;
+}
+.form-message[role="status"] {
+  line-height: 1.55;
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    scroll-behavior: auto !important;
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: .01ms !important;
+  }
+}
